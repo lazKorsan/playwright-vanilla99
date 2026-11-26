@@ -7,6 +7,7 @@ test('register from dynamitiquesier', async ({page}) => {
 
     await page.goto(process.env.INSTU_URL!);
 
+
     await page.getByRole('link', {name: 'Register'}).click();
 
 

@@ -4,9 +4,7 @@ import {StudentPage} from "../../main/pages/StudentPage";
 import {ClickUtils} from "../../main/utils/ClickUtils";
 import {SendKeysUtils} from "../../main/utils/SendKeysUtils";
 import {ReusableMethods} from "../../main/utils/ReusableMethods";
-import {InstuLearnPage} from "../../main/pages/InstuLearnPage";
-import {expect} from "@playwright/test";
-import {AccountStorageHelper} from "../../main/utils/AccountStorageHelper";
+
 
 
 Given(/^Student kullanicisi "([^"]*)" sayfasina gider$/, async function (urlKey: string) {
@@ -17,6 +15,7 @@ Given(/^Student kullanicisi "([^"]*)" sayfasina gider$/, async function (urlKey:
 
     // anaSayfaya gitmek
     await this.page.goto(url);
+
 
     // loginfo
     LoggerHelper.logInfo(`Student kullanicisi "${url}" sayfasina gider`);
